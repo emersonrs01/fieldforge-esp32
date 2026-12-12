@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12",
+  "native_checks": 380728,
+  "checks": [
+    {
+      "check": "native",
+      "exit_code": 0,
+      "seconds": 6.44
+    },
+    {
+      "check": "firmware",
+      "exit_code": 0,
+      "seconds": 43.0,
+      "ram_bytes": 49064,
+      "flash_bytes": 1034969
+    },
+    {
+      "check": "teste_oled",
+      "exit_code": 0,
+      "seconds": 17.92,
+      "ram_bytes": 23684,
+      "flash_bytes": 355452
+    },
+    {
+      "check": "teste_reed",
+      "exit_code": 0,
+      "seconds": 12.96,
+      "ram_bytes": 22132,
+      "flash_bytes": 291036
+    },
+    {
+      "check": "teste_leds_botoes",
+      "exit_code": 0,
+      "seconds": 18.09,
+      "ram_bytes": 24508,
+      "flash_bytes": 378989
+    },
+    {
+      "check": "cad",
+      "exit_code": 0,
+      "seconds": 0.24
+    }
+  ],
+  "hardware_test_performed": false,
+  "remote_ci_run": false
+}

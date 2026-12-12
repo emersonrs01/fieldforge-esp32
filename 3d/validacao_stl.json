@@ -1,0 +1,132 @@
+[
+  {
+    "file": "alca.stl",
+    "triangles": 1060,
+    "size_mm": [
+      112.0,
+      80.0,
+      8.0
+    ],
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        112.0,
+        80.0,
+        8.0
+      ]
+    ],
+    "volume_cm3": 37.514,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "degenerate_triangles": 0,
+    "components": 1
+  },
+  {
+    "file": "base.stl",
+    "triangles": 3736,
+    "size_mm": [
+      200.0,
+      160.0,
+      85.0
+    ],
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        200.0,
+        160.0,
+        85.0
+      ]
+    ],
+    "volume_cm3": 319.266,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "degenerate_triangles": 0,
+    "components": 1
+  },
+  {
+    "file": "cupom.stl",
+    "triangles": 808,
+    "size_mm": [
+      115.0,
+      65.0,
+      3.0
+    ],
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        115.0,
+        65.0,
+        3.0
+      ]
+    ],
+    "volume_cm3": 16.197,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "degenerate_triangles": 0,
+    "components": 1
+  },
+  {
+    "file": "suporte_anel.stl",
+    "triangles": 1568,
+    "size_mm": [
+      56.0,
+      56.0,
+      3.0
+    ],
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        56.0,
+        56.0,
+        3.0
+      ]
+    ],
+    "volume_cm3": 9.125,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "degenerate_triangles": 0,
+    "components": 1
+  },
+  {
+    "file": "tampa.stl",
+    "triangles": 7852,
+    "size_mm": [
+      200.0,
+      160.0,
+      8.0
+    ],
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        200.0,
+        160.0,
+        8.0
+      ]
+    ],
+    "volume_cm3": 84.432,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "degenerate_triangles": 0,
+    "components": 1
+  }
+]

@@ -1,0 +1,14 @@
+**/.pio/
+**/.vscode/
+**/__pycache__/
+*.pyc
+*.log
+*.bin
+*.elf
+*.map
+*.zip
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
