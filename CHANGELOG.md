@@ -15,3 +15,8 @@
 - Adotada a licença MIT para o material próprio por autorização do titular.
 - Autoria e copyright de 2026: Emerson da Rocha.
 - Atualizados READMEs e rascunhos do Reddit; publicação remota ainda pendente.
+
+## Nome comunitário — 2026-12-12
+
+- Escolhido FieldForge ESP32 para a apresentação pública, preservando a origem Zona de Combate V2 e a autoria Emerson da Rocha.
+- Destino planejado: emersonrs01/fieldforge-esp32.

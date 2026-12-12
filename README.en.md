@@ -1,6 +1,8 @@
-# Zona de Combate — ESP32 airsoft game controller
+# FieldForge ESP32 — community airsoft game controller
 
 [Português](README.md)
+
+Originally developed as the Zona de Combate V2 prototype, now prepared for community collaboration.
 
 **Development prototype under the [MIT License](LICENSE). Copyright (c) 2026 Emerson da Rocha. Remote publication is still pending. Third-party dependencies retain their own licenses.**
 

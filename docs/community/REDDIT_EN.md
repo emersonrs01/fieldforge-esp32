@@ -8,11 +8,11 @@ I'm opening up my ESP32 airsoft game controller: four game modes, OLED and two N
 
 ## Body
 
-I'm developing Zona de Combate, an airsoft objective/game controller. V2 combines an ESP32-WROOM, a 0.96-inch SSD1306 OLED, three buttons, two 12-pixel NeoPixel rings and a MOSFET-switched siren in one device.
+I'm developing FieldForge ESP32, an airsoft objective/game controller originally built as the Zona de Combate V2 prototype. V2 combines an ESP32-WROOM, a 0.96-inch SSD1306 OLED, three buttons, two 12-pixel NeoPixel rings and a MOSFET-switched siren in one device.
 
 The firmware supports Domination, Bomb, Conquest and Sabotage, with match durations up to 120 minutes. It can start locally after a configurable delay; starting through two external ESP-NOW bases is optional.
 
-Source: https://github.com/emersonrs01/zona-de-combate-esp32. MIT License. Author: Emerson da Rocha.
+Source: https://github.com/emersonrs01/fieldforge-esp32. MIT License. Author: Emerson da Rocha.
 
 I'm sharing the firmware, host-side tests, component diagnostics and editable enclosure CAD/STLs. Code and documentation were developed with AI assistance and local review/testing.
 

@@ -8,7 +8,7 @@ Licença MIT autorizada e nome de autoria confirmado pelo titular: Emerson da Ro
 
 ## Informações pendentes para publicar
 
-1. Conta autenticada confirmada: emersonrs01 (ID 60908442). Destino definido: https://github.com/emersonrs01/zona-de-combate-esp32. O repositório não foi encontrado nesta verificação. A integração atual escreve em repositórios existentes, mas não oferece criação de repositório; criar o repositório público vazio para permitir o envio.
+1. Conta autenticada confirmada: emersonrs01 (ID 60908442). Destino definido: https://github.com/emersonrs01/fieldforge-esp32. O repositório não foi encontrado nesta verificação. A integração atual escreve em repositórios existentes, mas não oferece criação de repositório; criar o repositório público vazio para permitir o envio.
 2. Escolher o subreddit e o idioma. Os textos PT/EN estão em docs/community/, com licença MIT e endereço planejado já indicados; aguardar a criação e o envio do repositório antes de postar.
 
 ## GitHub

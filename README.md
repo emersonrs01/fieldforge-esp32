@@ -1,4 +1,6 @@
-# Zona de Combate — controlador de jogos de airsoft com ESP32
+# FieldForge ESP32 — controlador comunitário de jogos de airsoft
+
+Originado do protótipo Zona de Combate V2, para experimentar e melhorar jogos em comunidade.
 
 [English](README.en.md) · [Hardware](docs/HARDWARE.md) · [Modos](docs/MODOS.md) · [Validação](docs/VALIDACAO.md) · [Gabinete 3D](3d/README.md)
 
