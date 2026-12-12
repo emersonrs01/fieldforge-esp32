@@ -20,3 +20,8 @@
 
 - Escolhido FieldForge ESP32 para a apresentação pública, preservando a origem Zona de Combate V2 e a autoria Emerson da Rocha.
 - Destino planejado: emersonrs01/fieldforge-esp32.
+
+## Publicação no GitHub — 2026-12-12
+
+- Repositório público FieldForge ESP32 criado em emersonrs01/fieldforge-esp32.
+- Arquivos enviados e conferidos por commit e árvore remotos; Reddit ainda em rascunho.

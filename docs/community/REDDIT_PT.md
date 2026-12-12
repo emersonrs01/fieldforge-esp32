@@ -1,6 +1,6 @@
 # Rascunho para Reddit — português
 
-**Não enviado. Repositório planejado abaixo; aguardar sua criação e envio dos arquivos antes de postar. Confirmar subreddit/regras. Licença MIT; autor: Emerson da Rocha.**
+**Não enviado. Repositório publicado abaixo. Confirmar subreddit/regras antes de postar. Licença MIT; autor: Emerson da Rocha.**
 
 ## Título
 

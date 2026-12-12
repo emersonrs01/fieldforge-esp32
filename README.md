@@ -4,7 +4,7 @@ Originado do protótipo Zona de Combate V2, para experimentar e melhorar jogos e
 
 [English](README.en.md) · [Hardware](docs/HARDWARE.md) · [Modos](docs/MODOS.md) · [Validação](docs/VALIDACAO.md) · [Gabinete 3D](3d/README.md)
 
-**Protótipo em desenvolvimento, licenciado sob MIT. Autor: Emerson da Rocha. A publicação no GitHub e no Reddit ainda está pendente.**
+**Protótipo em desenvolvimento, licenciado sob MIT. Autor: Emerson da Rocha. Repositório público: https://github.com/emersonrs01/fieldforge-esp32. O tópico do Reddit ainda não foi publicado.**
 
 Um único ESP32-WROOM reúne cronômetro, OLED de 0,96 polegada, três botões, dois anéis NeoPixel de 12 LEDs e acionamento local de sirene para partidas de airsoft. O início pode ser local, com espera configurável, ou por duas bases externas opcionais via ESP-NOW.
 

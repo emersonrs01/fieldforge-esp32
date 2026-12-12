@@ -1,6 +1,6 @@
 # Reddit draft — English
 
-**Not submitted. The repository URL below is planned; wait until the repository and files are published, then verify the target subreddit's rules. MIT License; author: Emerson da Rocha.**
+**Not submitted. The repository below is public. Verify the target subreddit's rules before posting. MIT License; author: Emerson da Rocha.**
 
 ## Title
 

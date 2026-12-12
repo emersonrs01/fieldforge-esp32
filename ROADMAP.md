@@ -9,7 +9,8 @@
 - [ ] Medir OLED, anéis, botões, baterias e sirene para fechar encaixes do gabinete.
 - [ ] Imprimir cupom, ajustar tolerâncias e testar resistência/uso em campo.
 - [x] Definir licença MIT e autoria de Emerson da Rocha.
-- [ ] Confirmar conta e destino de publicação.
-- [ ] Publicar repositório e inserir o link real no tópico escolhido do Reddit.
+- [x] Conta emersonrs01 e repositorio fieldforge-esp32 definidos.
+- [x] Publicar repositorio e inserir o link nos rascunhos do Reddit.
+- [ ] Escolher subreddit e publicar o topico.
 
 Cartões magnéticos/reed por botão ficam para uma etapa posterior. Não há implementação de identificação RFID/NFC.

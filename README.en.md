@@ -4,7 +4,7 @@
 
 Originally developed as the Zona de Combate V2 prototype, now prepared for community collaboration.
 
-**Development prototype under the [MIT License](LICENSE). Copyright (c) 2026 Emerson da Rocha. Remote publication is still pending. Third-party dependencies retain their own licenses.**
+**Development prototype under the [MIT License](LICENSE). Copyright (c) 2026 Emerson da Rocha. Public repository: https://github.com/emersonrs01/fieldforge-esp32. The Reddit announcement has not been posted. Third-party dependencies retain their own licenses.**
 
 A single ESP32-WROOM combines an SSD1306 128×64 OLED, three buttons, two 12-pixel NeoPixel rings and a locally switched siren. Game modes are Domination, Bomb, Conquest and Sabotage. Match duration is 5–120 minutes; local start delay is 0–300 seconds. Starting through two ESP-NOW bases is optional. Remote base firmware is not included.
 
