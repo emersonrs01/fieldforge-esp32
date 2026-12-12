@@ -42,5 +42,12 @@
     }
   ],
   "hardware_test_performed": false,
-  "remote_ci_run": false
+  "remote_ci_run": true,
+  "remote_ci": {
+    "url": "https://github.com/emersonrs01/fieldforge-esp32/actions/runs/48933337197",
+    "commit": "1a68475f6eb1c32f96e21080caf483c671d59a5a",
+    "conclusion": "success",
+    "jobs": 5,
+    "verified_at": "2026-12-12T04:59:02.270216+00:00"
+  }
 }

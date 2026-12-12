@@ -13,7 +13,7 @@ PlatformIO, placa esp32dev, plataforma espressif32 8.0.0. Dependências resolvid
 | examples/teste_reed | SUCCESS | 22.132 bytes | 291.036 bytes |
 | examples/teste_leds_botoes | SUCCESS | 24.508 bytes | 378.989 bytes |
 
-Os resultados são de compilação local, não execução no GitHub Actions nem prova de funcionamento físico. A configuração da CI foi preparada e ainda não executada remotamente. Metadados resumidos em [validacao_local.json](validacao_local.json). Logs de compilação ficam apenas no cache local `.pio/publication-checks/`, fora do pacote público.
+Os valores de memória da tabela são da compilação local. Após a publicação, os cinco jobs da [CI no GitHub](https://github.com/emersonrs01/fieldforge-esp32/actions/runs/48933337197) também concluíram com sucesso: testes nativos, firmware raiz e os três exemplos. O código validado remotamente corresponde ao commit `1a68475f6eb1c32f96e21080caf483c671d59a5a`. Foram confirmadas as mesmas 380.728 verificações nativas nos logs remotos. Isso não comprova funcionamento físico. Metadados em [validacao_local.json](validacao_local.json); os logs locais de compilação ficam no cache `.pio/publication-checks/`, fora do pacote público.
 
 ## Testes nativos
 
